@@ -9,7 +9,10 @@
   <meta property="og:description" content="I run two real businesses and build the AI software that runs them, with Grok as part of the crew.">
   <meta property="og:image" content="https://josecescobar.github.io/jose-portfolio/img/work/home.jpg">
   <meta name="theme-color" content="#0b0b0c">
-  <link rel="icon" href="favicon.ico">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="manifest" href="site.webmanifest">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://josecescobar.github.io/jose-portfolio/img/work/home.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -69,6 +72,41 @@ keepa_lookup · draft_listing <span class="m">never submits</span>
 <span class="c"># eBay</span>
 store_overview · stale_listings · payouts
 <span class="g">READONLY=1</span> <span class="m">store changes blocked</span></pre>
+        </div>
+      </div>
+      <div class="flow" aria-label="Catalog Ops flow">
+        <p class="kicker">A real Catalog Ops run</p>
+        <ol>
+          <li><b>Box photo</b><span>Sent from my phone</span></li>
+          <li><b>Read the label</b><span>Style code, size, UPC, country</span></li>
+          <li><b>Match the catalog</b><span>catalog_search → size_family</span></li>
+          <li><b>Check the money</b><span>can_i_list · offers · fees · Keepa</span></li>
+          <li><b>Draft the listing</b><span>House title format, every field filled</span></li>
+          <li class="gate"><b>My yes</b><span>Only then does Grok Bot submit</span></li>
+        </ol>
+      </div>
+
+      <div class="arch" aria-label="How the pieces connect">
+        <div class="arch-col">
+          <p class="kicker">Agents</p>
+          <div class="node hl">Grok Bot · Catalog Ops</div>
+          <div class="node hl">Grok 4.7 · Hermes &amp; OpenBot</div>
+          <div class="node">Claude Code · Codex</div>
+        </div>
+        <div class="arch-arrow" aria-hidden="true"><span>MCP</span></div>
+        <div class="arch-col">
+          <p class="kicker">Tools I wrote</p>
+          <div class="node">summit-amazon</div>
+          <div class="node">catalog-ops</div>
+          <div class="node">summit-ebay <i>read-only</i></div>
+          <div class="node">sourcing</div>
+        </div>
+        <div class="arch-arrow" aria-hidden="true"><span>API</span></div>
+        <div class="arch-col">
+          <p class="kicker">Live data</p>
+          <div class="node">Amazon Selling Partner API</div>
+          <div class="node">eBay</div>
+          <div class="node">Keepa · Rainforest</div>
         </div>
       </div>
     </section>
@@ -177,5 +215,6 @@ store_overview · stale_listings · payouts
   </main>
 
   <footer class="foot">© 2026 Jose C. Escobar · Martinsburg, WV</footer>
+  <script src="js/reveal.js" defer></script>
 </body>
 </html>
