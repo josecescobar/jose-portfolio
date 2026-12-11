@@ -57,6 +57,7 @@
           <p>Summit Source's day-to-day runs through Grok. Grok Bot is our <strong>Catalog Ops</strong> agent: I send it a photo of a shoe box, and it reads the style code and UPC, finds the right Amazon catalog family, checks if we're allowed to sell it, and drafts the listing in our house format.</p>
           <p>To make that real instead of guesswork, I wrote the tools Grok calls. They're <strong>MCP servers</strong> that talk to the Amazon Selling Partner API, eBay and Keepa, so Grok answers from our actual inventory, orders and fees.</p>
           <p>The same tools plug into Grok 4.7 agents in Hermes and OpenBot for daily and weekly reports. Everything is read-only by default. Anything that spends money or changes a listing waits for my yes.</p>
+          <p><strong>Open source:</strong> the Keepa part is public as <a class="link" href="https://github.com/josecescobar/keepa-reseller-mcp" target="_blank" rel="noopener">keepa-reseller-mcp ↗</a>. It's a read-only MCP server with price history, product finder and profit checks, tested, with Grok Build setup in the README.</p>
         </div>
         <div class="terminal" aria-label="Example tools">
           <div class="term-bar"><i></i><i></i><i></i><span>grok · summit tools</span></div>
@@ -165,10 +166,11 @@ store_overview · stale_listings · payouts
           <ul class="chips"><li>Python</li><li>Twilio</li><li>Fly.io</li></ul>
         </article>
         <article class="card" id="summit-agent-toolkit">
-          <p class="tag">In daily use · private repo</p>
+          <p class="tag">In daily use · Keepa tools open source</p>
           <h3>Summit Source agent toolkit</h3>
           <p>MCP servers for Amazon SP-API, eBay and Keepa that give Grok, Claude and Codex agents the same live seller data, with write tools locked behind approval.</p>
           <ul class="chips"><li>Python</li><li>MCP</li><li>SP-API</li><li>Keepa</li></ul>
+          <p style="margin-top:14px"><a class="link" href="https://github.com/josecescobar/keepa-reseller-mcp" target="_blank" rel="noopener">View the Keepa code ↗</a></p>
         </article>
         <article class="card" id="jose-voice">
           <p class="tag">In daily use · 2026</p>
