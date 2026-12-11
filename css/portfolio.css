@@ -154,3 +154,11 @@ h3{font:600 19px/1.3 var(--sans);margin-bottom:10px;letter-spacing:-.01em}
   .flow li+li{border-left:0;border-top:1px solid var(--line)}
 }
 @media (max-width:620px){ .terminal pre{font-size:11px;padding:18px 16px 22px} }
+
+/* alternate feature + anchor offset */
+.feature.flip{grid-template-columns:1fr 1.35fr;margin:0 0 56px}
+.feature.flip .feature-media{order:2}
+[id]{scroll-margin-top:84px}
+.card:target,.feature:target,.shot:target{border-color:rgba(216,179,122,.6);box-shadow:0 0 0 4px rgba(216,179,122,.08)}
+.feature:target{border:1px solid rgba(216,179,122,.6);border-radius:16px;padding:20px}
+@media (max-width:900px){ .feature.flip{grid-template-columns:1fr} .feature.flip .feature-media{order:0} }

@@ -7,3 +7,14 @@
   }, { rootMargin: '0px 0px -8% 0px' });
   items.forEach((el) => { el.classList.add('reveal'); io.observe(el); });
 })();
+
+// Project links (#jose-voice etc.): land exactly on the project once images have sized.
+(() => {
+  const go = () => {
+    const id = decodeURIComponent(location.hash.slice(1));
+    const el = id && document.getElementById(id);
+    if (el) { el.classList.add('in'); el.scrollIntoView({ block: 'start' }); }
+  };
+  if (location.hash) { window.addEventListener('load', go); setTimeout(go, 400); }
+  window.addEventListener('hashchange', go);
+})();
