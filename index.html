@@ -1,204 +1,181 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Jose Escobar - Front End Developer</title>
-    <meta name="description" content="Portfolio of Jose Escobar, a Front End Web Developer passionate about creating beautiful and functional web experiences.">
-    <meta name="keywords" content="Jose Escobar, Front End Developer, Web Developer, Portfolio">
-    <meta name="author" content="Jose Escobar">
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="icon" type="image/png" href="img/favicon.ico">
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
-    <script defer src="js/webpack.config.prod.js"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jose C. Escobar · Contractor who builds his own AI software</title>
+  <meta name="description" content="Jose C. Escobar runs a family remodeling company and an Amazon resale business, and builds the AI software that runs them: websites, an AI phone receptionist, MCP tools for Grok agents, and a voice app.">
+  <meta property="og:title" content="Jose C. Escobar · Builder">
+  <meta property="og:description" content="I run two real businesses and build the AI software that runs them, with Grok as part of the crew.">
+  <meta property="og:image" content="https://josecescobar.github.io/jose-portfolio/img/work/home.jpg">
+  <meta name="theme-color" content="#0b0b0c">
+  <link rel="icon" href="favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/portfolio.css">
 </head>
-
 <body>
-<!-- Header Section -->
-<header class="main-header">
-    <nav class="navbar">
-        <div class="logo" id="logo">
-            <a href="#">Jose Escobar</a> <!-- Logo or site name -->
-        </div>
-        <ul class="nav-links">
-            <li><a href="#about">About</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-        <button class="hamburger-menu" aria-label="Menu">
-            <span class="hamburger-bar"></span>
-            <span class="hamburger-bar"></span>
-            <span class="hamburger-bar"></span>
-        </button>
+  <header class="nav">
+    <a href="#top" class="brand">JCE<span>.</span></a>
+    <nav>
+      <a href="#grok">With Grok</a>
+      <a href="#work">Work</a>
+      <a href="#how">How I ship</a>
+      <a href="#contact" class="nav-cta">Contact</a>
     </nav>
-</header>
+  </header>
 
-<!-- Hero Section -->
-<section id="hero">
-    <div class="hero-content">
-        <img src="img/bitmoji-waving.png" alt="Jose waving" class="hero-bitmoji">
-        <h1>Hi, I'm Jose Escobar</h1>
-        <p>A Front End Web Developer passionate about creating beautiful and functional web experiences.</p>
-        <a href="#projects" class="btn-primary">View My Work</a>
-    </div>
-</section>
+  <main id="top">
+    <section class="hero">
+      <p class="eyebrow"><span class="dot"></span>Builder · Martinsburg, West Virginia</p>
+      <h1>I run two real businesses.<br>I build the <em>AI software</em> that runs them.</h1>
+      <p class="lede">I'm Jose C. Escobar. By day I run <strong>Real Elite Contracting</strong>, a family design-build remodeling company, and <strong>Summit Source</strong>, an Amazon and eBay resale business. The rest of the time I build the tools behind both: the website that brings in clients, an AI receptionist that answers our phone, and agent tools that let Grok work straight off our live seller data.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#work">See the work</a>
+        <a class="btn btn-ghost" href="https://realelitecontracting.com" target="_blank" rel="noopener">Visit a live project ↗</a>
+      </div>
+      <dl class="facts">
+        <div><dt>528</dt><dd>commits on my main production site</dd></div>
+        <div><dt>266</dt><dd>reviewed pull requests merged there</dd></div>
+        <div><dt>2</dt><dd>businesses running on software I built</dd></div>
+      </dl>
+      <p class="facts-note">Counts from GitHub, December 2026.</p>
+    </section>
 
-<!-- About Section -->
-<section id="about">
-    <h2>About Me</h2>
-    <div class="about-container">
-        <img src="img/bitmoji-smiling.png" alt="Jose smiling" class="about-bitmoji">
-        <div class="about-content">
-            <p>I'm a self-taught web developer with a love for technology and problem-solving. My passion for creating intuitive and engaging user interfaces drives me to continuously learn and improve my skills.</p>
-            <p>With a background in graphic design, I bring a unique perspective to web development, combining aesthetics with functionality. I enjoy working on projects that challenge me to think creatively and push the boundaries of what's possible on the web.</p>
-            <p>In my free time, I love exploring new technologies, contributing to open-source projects, and sharing my knowledge through blogging and mentoring aspiring developers.</p>
+    <section id="grok" class="section grok">
+      <div class="section-head">
+        <p class="kicker">01 · Building with Grok</p>
+        <h2>Grok is on the crew, not a chat tab.</h2>
+      </div>
+      <div class="grok-grid">
+        <div class="grok-copy">
+          <p>Summit Source's day-to-day runs through Grok. Grok Bot is our <strong>Catalog Ops</strong> agent: I send it a photo of a shoe box, and it reads the style code and UPC, finds the right Amazon catalog family, checks if we're allowed to sell it, and drafts the listing in our house format.</p>
+          <p>To make that real instead of guesswork, I wrote the tools Grok calls. They're <strong>MCP servers</strong> that talk to the Amazon Selling Partner API, eBay and Keepa, so Grok answers from our actual inventory, orders and fees.</p>
+          <p>The same tools plug into Grok 4.7 agents in Hermes and OpenBot for daily and weekly reports. Everything is read-only by default. Anything that spends money or changes a listing waits for my yes.</p>
         </div>
-    </div>
-</section>
+        <div class="terminal" aria-label="Example tools">
+          <div class="term-bar"><i></i><i></i><i></i><span>grok · summit tools</span></div>
+<pre><span class="c"># Amazon (SP-API)</span>
+fba_inventory · order_history · sales_history
+reimbursement_audit · removals · run_report
 
-<!-- Projects Section -->
-<section id="projects">
-    <h2>Projects</h2>
-    <div class="projects-container">
-        <!-- GitHub Repo Gallery Project Card -->
-        <div class="project-card">
-            <img src="img/github-repo-gallery.png" alt="Screenshot of GitHub Repo Gallery project">
-            <h3>GitHub Repo Gallery</h3>
-            <p>A project using GitHub API to display repository information. Demonstrates proficiency in working with real-time data and API integration.</p>
-            <a href="https://josecescobar.github.io/github-repo-gallery/" target="_blank">View Project</a>
+<span class="c"># Catalog Ops</span>
+catalog_search <span class="m">UPC → ASIN</span>
+size_family    <span class="m">spot orphan &amp; missing sizes</span>
+listing_problems · can_i_list · offers · fees
+keepa_lookup · draft_listing <span class="m">never submits</span>
+
+<span class="c"># eBay</span>
+store_overview · stale_listings · payouts
+<span class="g">READONLY=1</span> <span class="m">store changes blocked</span></pre>
         </div>
+      </div>
+    </section>
 
-        <!-- Guess the Word Game Project Card -->
-        <div class="project-card">
-            <img src="img/guess-the-word-main.png" alt="Screenshot of Guess the Word Game project">
-            <h3>Guess the Word Game</h3>
-            <p>An interactive game showcasing JavaScript skills including DOM manipulation and logic design, providing engaging user experience.</p>
-            <a href="https://josecescobar.github.io/guess-the-word-main/" target="_blank">View Project</a>
+    <section id="work" class="section">
+      <div class="section-head">
+        <p class="kicker">02 · Selected work</p>
+        <h2>Shipped, in use, paying for itself.</h2>
+      </div>
+
+      <article class="feature">
+        <div class="feature-media">
+          <img src="img/work/home.jpg" alt="Real Elite Contracting homepage" loading="lazy">
         </div>
-
-        <!-- West Virginia Fun Facts Project Card -->
-        <div class="project-card">
-            <img src="img/west-virginia-website.png" alt="Screenshot of West Virginia Fun Facts project">
-            <h3>West Virginia Fun Facts</h3>
-            <p>A multi-page website showcasing content-focused design using HTML, CSS, and a visually organized layout.</p>
-            <a href="https://josecescobar.github.io/west-virginia-website/fun-facts.html" target="_blank">View Project</a>
+        <div class="feature-body">
+          <p class="tag">Live · realelitecontracting.com</p>
+          <h3>Real Elite Contracting website</h3>
+          <p>The company's main source of clients. It's a fast Next.js site with town and service pages built for search, an instant-quote flow, online booking for free estimate visits, and a lead pipeline that drops every request into our job board.</p>
+          <ul class="chips"><li>Next.js</li><li>TypeScript</li><li>Vercel</li><li>Vitest</li></ul>
+          <p class="meta">528 commits · 266 merged PRs</p>
+          <a class="link" href="https://realelitecontracting.com" target="_blank" rel="noopener">Open the site ↗</a>
         </div>
+      </article>
 
-        <!-- Epic Mix Playlist Project Card -->
-        <div class="project-card">
-            <img src="img/epic-mix-playlist.png" alt="Screenshot of Epic Mix Playlist project">
-            <h3>Epic Mix Playlist</h3>
-            <p>A themed interactive playlist showcasing CSS and JavaScript skills to create an engaging UI.</p>
-            <a href="https://josecescobar.github.io/epic-mix-playlist/" target="_blank">View Project</a>
-        </div>
+      <div class="duo">
+        <figure class="shot">
+          <img src="img/work/visualizer.jpg" alt="Kitchen visualizer" loading="lazy">
+          <figcaption><strong>Kitchen visualizer.</strong> Clients pick a look, then swap cabinets, counters and hardware live. <a href="https://realelitecontracting.com/kitchen-visualizer" target="_blank" rel="noopener">Try it ↗</a></figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="img/work/areas.jpg" alt="Service area map with ZIP check" loading="lazy">
+          <figcaption><strong>Service-area map.</strong> An interactive county map with a ZIP and town checker across WV, VA, MD and PA. <a href="https://realelitecontracting.com/service-areas" target="_blank" rel="noopener">Try it ↗</a></figcaption>
+        </figure>
+      </div>
 
-        <!-- Unplugged Website Project Card -->
-        <div class="project-card">
-            <img src="img/206-unplugged.png" alt="Screenshot of Unplugged Website project">
-            <h3>Unplugged Website</h3>
-            <p>A static HTML/CSS website with a clean layout. Demonstrates ability to structure information effectively.</p>
-            <a href="https://josecescobar.github.io/206-unplugged/" target="_blank">View Project</a>
-        </div>
+      <div class="cards">
+        <article class="card">
+          <p class="tag">Live · private repo</p>
+          <h3>Alex, AI phone receptionist</h3>
+          <p>Answers the company line, talks with homeowners about their project and books free estimate visits. It's a voice agent on Twilio, deployed on Fly.io.</p>
+          <ul class="chips"><li>Python</li><li>Twilio</li><li>Fly.io</li></ul>
+        </article>
+        <article class="card">
+          <p class="tag">In daily use · private repo</p>
+          <h3>Summit Source agent toolkit</h3>
+          <p>MCP servers for Amazon SP-API, eBay and Keepa that give Grok, Claude and Codex agents the same live seller data, with write tools locked behind approval.</p>
+          <ul class="chips"><li>Python</li><li>MCP</li><li>SP-API</li><li>Keepa</li></ul>
+        </article>
+        <article class="card">
+          <p class="tag">In daily use · 2026</p>
+          <h3>Jose Voice</h3>
+          <p>My own Mac dictation app. Hold a key and talk. It types into any app, cleans up the text with on-device AI, edits selected text by voice, matches each app's style, learns my corrections and recovers when the mic switches.</p>
+          <ul class="chips"><li>Swift 6</li><li>Speech</li><li>Foundation Models</li></ul>
+        </article>
+        <article class="card">
+          <p class="tag">Internal · private repo</p>
+          <h3>RealEliteHQ</h3>
+          <p>Mission control for my brother and me. It tracks jobs, crews, leads and money in one place, and it's the tool we open every morning.</p>
+          <ul class="chips"><li>TypeScript</li><li>React</li></ul>
+          <p class="meta">530 commits · 181 merged PRs</p>
+        </article>
+        <article class="card">
+          <p class="tag">Internal · private repo</p>
+          <h3>SourceTool</h3>
+          <p>The sourcing app for the resale business. It scores products on price history, sales rank and fees, so buying decisions run on numbers.</p>
+          <ul class="chips"><li>TypeScript</li><li>Keepa</li></ul>
+          <p class="meta">196 commits</p>
+        </article>
+        <article class="card">
+          <p class="tag">Internal · private repos</p>
+          <h3>Job Board &amp; Books plugins</h3>
+          <p>Plugins for my agent control plane. One is a scored leads inbox and construction job board. The other is a Books &amp; Tax desk that keeps the company's ledger ready for our CPA.</p>
+          <ul class="chips"><li>TypeScript</li><li>Plugins</li></ul>
+        </article>
+      </div>
+    </section>
 
-        <!-- Jubilee Austen Website Project Card -->
-        <div class="project-card">
-            <img src="img/jubilee-austen.png" alt="Screenshot of Jubilee Austen project">
-            <h3>Jubilee Austen</h3>
-            <p>A visually appealing website with a clean and elegant layout. Demonstrates basic HTML/CSS skills.</p>
-            <a href="https://josecescobar.github.io/jubilee-austen/" target="_blank">View Project</a>
-        </div>
+    <section id="how" class="section">
+      <div class="section-head">
+        <p class="kicker">03 · How I ship</p>
+        <h2>AI does the typing. The quality gate stays human-grade.</h2>
+      </div>
+      <ol class="steps">
+        <li><span>1</span><h3>Agents on branches</h3><p>Grok, Claude and Codex agents each work on their own branch. Nothing lands on main directly.</p></li>
+        <li><span>2</span><h3>Second-model review</h3><p>A different model reviews every pull request and has to pass it. I take over after two failures instead of letting it loop.</p></li>
+        <li><span>3</span><h3>Tests and CI green</h3><p>The full test suite and CI must pass on the exact commit being merged.</p></li>
+        <li><span>4</span><h3>Verify live</h3><p>After a deploy, I check the real page. Anything touching money, customers or live listings needs my explicit yes.</p></li>
+      </ol>
+    </section>
 
-        <!-- Add more projects as needed -->
-    </div>
-</section>
+    <section class="section stack">
+      <p class="kicker">Toolbox</p>
+      <ul class="chips big">
+        <li>Grok</li><li>Grok Bot</li><li>Claude Code</li><li>Codex</li><li>MCP</li><li>TypeScript</li><li>Next.js</li><li>React</li><li>Python</li><li>Swift</li><li>Vercel</li><li>Fly.io</li><li>Twilio</li><li>Amazon SP-API</li><li>eBay API</li><li>Keepa</li><li>Docker</li><li>GitHub Actions</li>
+      </ul>
+    </section>
 
+    <section id="contact" class="section contact">
+      <h2>Building in the real world,<br><em>with Grok on the crew.</em></h2>
+      <p>I want to build more of my business on Grok and share what works with other builders.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="https://github.com/josecescobar" target="_blank" rel="noopener">GitHub ↗</a>
+        <a class="btn btn-ghost" href="https://realelitecontracting.com" target="_blank" rel="noopener">Real Elite Contracting ↗</a>
+      </div>
+    </section>
+  </main>
 
-<!-- Skills Section -->
-<section id="skills">
-    <h2>Skills</h2>
-    <div class="skills-container">
-    <img src="img/bitmoji-thinking.png" alt="Jose thinking" class="skills-bitmoji">
-    <!-- HTML & CSS Skill -->
-    <div class="skill">
-        <img src="img/html5-original.png" alt="HTML">
-        <p>HTML & CSS</p>
-    </div>
-    <!-- CSS Icon -->
-    <div class="skill">
-        <img src="img/css3-original.png" alt="CSS">
-        <p>CSS</p>
-    </div>
-    <!-- JavaScript Skill -->
-    <div class="skill">
-        <img src="img/javascript-original.png" alt="JavaScript">
-        <p>JavaScript</p>
-    </div>
-    <!-- React Skill -->
-    <div class="skill">
-        <img src="img/react-original.png" alt="React">
-        <p>React</p>
-    </div>
-    <!-- Git Skill -->
-    <div class="skill">
-        <img src="img/git-original.png" alt="Git">
-        <p>Git & GitHub</p>
-    </div>
-    <!-- Webpack Skill -->
-    <div class="skill">
-        <img src="img/webpack-original.png" alt="Webpack">
-        <p>Webpack</p>
-    </div>
-    <!-- Photoshop Skill -->
-    <div class="skill">
-        <img src="img/photoshop-original.png" alt="Photoshop">
-        <p>Photoshop</p>
-    </div>
-    <!-- Figma Skill -->
-    <div class="skill">
-        <img src="img/figma-original.png" alt="Figma">
-        <p>Figma</p>
-    </div>
-    <!-- Add more skills as needed -->
-</div>
-
-</section>
-
-<!-- Contact Section -->
-<section id="contact">
-    <h2>Contact</h2>
-    <p>Feel free to reach out to me for collaboration or if you have any questions!</p>
-    <form class="contact-form">
-        <div class="form-group">
-            <label for="name">Name</label>
-            <input type="text" id="name" name="name" required>
-        </div>
-        <div class="form-group">
-            <label for="email">Email</label>
-            <input type="email" id="email" name="email" required>
-        </div>
-        <div class="form-group">
-            <label for="message">Message</label>
-            <textarea id="message" name="message" rows="5" required></textarea>
-        </div>
-        <button type="submit" class="btn-primary">Send Message</button>
-    </form>
-    <ul class="contact-links">
-        <li>Email: <a href="mailto:your-email@example.com">your-email@example.com</a></li>
-        <li>GitHub: <a href="https://github.com/josecescobar" target="_blank">josecescobar</a></li>
-        <li>LinkedIn: <a href="https://linkedin.com/in/josecescobar" target="_blank">Jose Escobar</a></li>
-    </ul>
-</section>
-
-<!-- Footer Section -->
-<footer class="main-footer">
-    <p>&copy; 2024 Jose Escobar. All rights reserved.</p>
-    <div class="social-icons">
-        <a href="https://github.com/josecescobar" target="_blank"><img src="img/github-icon.svg" alt="GitHub"></a>
-        <a href="https://linkedin.com/in/josecescobar" target="_blank"><img src="img/linkedin-icon.svg" alt="LinkedIn"></a>
-    </div>
-</footer>
+  <footer class="foot">© 2026 Jose C. Escobar · Martinsburg, WV</footer>
 </body>
-
 </html>
